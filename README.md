@@ -38,3 +38,7 @@ Sign up with a new account to swipe through all eight sample pets.
 - Shelters are not verified, and listings are not moderated.
 - There is no location search. City is shown on the card only.
 - Photos are stored inside the database, and the session cookie is not marked `Secure`. Both need changing before this goes on the public internet.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
